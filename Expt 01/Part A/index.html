@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Map, Hotspot, Frames & Links</title>
+</head>
+<body>
+
+<h2>Embedded Google Map</h2>
+<iframe 
+    src="https://www.google.com/maps?q=chennai&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    width="400"
+    height="300">
+</iframe>
+
+<hr>
+
+<h2>Hot Spot (Image Map)</h2>
+<img src="worldimage.jpg" usemap="#worldmap" width="500" height="300">
+
+<map name="worldmap">
+    <area shape="rect" coords="220,120,300,200" href="india.html" alt="India">
+    <area shape="rect" coords="50,80,150,150" href="usa.html" alt="USA">
+    <area shape="rect" coords="350,180,450,260" href="australia.html" alt="Australia">
+</map>
+
+
+<hr>
+
+<h2>Frames & Links</h2>
+<a href="https://www.wikipedia.org" target="frame1">Open Wikipedia</a><br><br>
+
+<iframe name="frame1" width="400" height="300"></iframe>
+
+</body>
+</html>
